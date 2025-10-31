@@ -1,0 +1,2 @@
+# This package is only required for Windows users
+windows-curses ; platform_system == "Windows"

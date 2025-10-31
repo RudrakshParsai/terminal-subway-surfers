@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local game data
+highscore.txt
+
+# Virtual environment folders
+venv/
+.venv/
+env/
+.env/
