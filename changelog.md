@@ -12,7 +12,7 @@ This release adds major new gameplay mechanics, meta-features, and visual polish
     * `[T]` **Slow-Mo:** Resets the game speed back to the `START_SPEED`.
 * **Jump Mechanic:** Players can now press the `UP_ARROW` to jump.
 * **New Obstacle:** Added single-row "Barriers" (`=`). These can be safely passed over by jumping.
-* **High Score System:** The game now saves the high score to `train_game_highscore.txt`. The high score is displayed on the main UI and on the "Game Over" screen.
+* **High Score System:** The game now saves the high score to `highscore.txt`. The high score is displayed on the main UI and on the "Game Over" screen.
 
 ### 🎨 Visual Improvements
 

@@ -1,4 +1,4 @@
-# Terminal Train Dodger
+# Terminal Subway Surfers
 
 A fast-paced, "infinite runner" style game that runs entirely in your terminal!
 Dodge trains, avoid barriers, and collect coins to get the highest score.
@@ -10,7 +10,7 @@ new gameplay mechanics, power-ups, and meta-features.
 
 * Classic 3-lane infinite runner gameplay.
 * Dynamic speed increase: The game gets faster over time!
-* High Score System: Your best score is saved locally in `train_game_highscore.txt`.
+* High Score System: Your best score is saved locally in `highscore.txt`.
 * Colorful UI: Uses terminal colors for clear visuals.
 * Scrolling Scenery: Background elements (`.` and `*`) move to enhance the sense of speed.
 * Dashed Lane Lines: Lane markers scroll by, adding to the game's dynamism.
@@ -52,5 +52,5 @@ new gameplay mechanics, power-ups, and meta-features.
     ```
 3.  Run the game:
     ```sh
-    python train_game.py
+    python subway_v2.py
     ```
