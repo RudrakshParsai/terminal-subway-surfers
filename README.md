@@ -3,9 +3,6 @@
 A fast-paced, "infinite runner" style game that runs entirely in your terminal!
 Dodge trains, avoid barriers, and collect coins to get the highest score.
 
-This project was built from a simple prototype and expanded to include multiple
-new gameplay mechanics, power-ups, and meta-features.
-
 ## Features
 
 * Classic 3-lane infinite runner gameplay.
